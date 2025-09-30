@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+
+{% block title %}
+Services | Mohit's Book Store
+{% endblock title %}
+
+{% block body %}
+<div class="container my-5">
+  <h2 class="text-center mb-4">Our Services</h2>
+  <p class="text-center lead">
+    At <strong>Mohit's Book Store</strong>, we offer a wide range of products and services to make your reading and learning journey easy, affordable, and enjoyable.
+  </p>
+
+  <div class="row mt-5">
+    <!-- Online Book Selling -->
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow border-0">
+        <img src="https://source.unsplash.com/400x250/?books,reading" class="card-img-top" alt="Online Books">
+        <div class="card-body">
+          <h5 class="card-title">Online Book Selling</h5>
+          <p class="card-text">
+            Explore a vast collection of books from all genres — fiction, non-fiction, academic, and competitive exam guides — all available online at the best prices.
+          </p>
+          <a href="#" class="btn btn-primary w-100">Buy Books</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stationery Items -->
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow border-0">
+        <img src="https://source.unsplash.com/400x250/?stationery,pens" class="card-img-top" alt="Stationery">
+        <div class="card-body">
+          <h5 class="card-title">Stationery & Supplies</h5>
+          <p class="card-text">
+            From notebooks and pens to art supplies and office essentials — get everything you need for school, college, or work, all in one place.
+          </p>
+          <a href="#" class="btn btn-success w-100">Shop Stationery</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doorstep Delivery -->
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow border-0">
+        <img src="https://source.unsplash.com/400x250/?delivery,truck" class="card-img-top" alt="Fast Delivery">
+        <div class="card-body">
+          <h5 class="card-title">Fast Home Delivery</h5>
+          <p class="card-text">
+            Get your favorite books and stationery delivered right to your doorstep quickly and securely with our trusted delivery partners.
+          </p>
+          <a href="#" class="btn btn-warning w-100">Track Orders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mt-4">
+    <!-- Discounts and Offers -->
+    <div class="col-md-6 mb-4">
+      <div class="card h-100 shadow border-0">
+        <img src="https://source.unsplash.com/400x250/?discount,offer" class="card-img-top" alt="Discounts">
+        <div class="card-body">
+          <h5 class="card-title">Exclusive Offers & Discounts</h5>
+          <p class="card-text">
+            Save more with seasonal sales, student discounts, and special offers on books, bundles, and learning materials.
+          </p>
+          <a href="#" class="btn btn-danger w-100">View Offers</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customer Support -->
+    <div class="col-md-6 mb-4">
+      <div class="card h-100 shadow border-0">
+        <img src="https://source.unsplash.com/400x250/?support,customer" class="card-img-top" alt="Customer Support">
+        <div class="card-body">
+          <h5 class="card-title">24/7 Customer Support</h5>
+          <p class="card-text">
+            Need help with an order or product? Our support team is available round-the-clock to assist you through chat, email, or phone.
+          </p>
+          <a href="/contact" class="btn btn-info w-100 text-white">Contact Support</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock body %}

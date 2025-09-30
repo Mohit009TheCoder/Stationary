@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}
+About Us | Mohit's Book Store
+{% endblock title %}
+
+{% block body %}
+<div class="container my-5">
+  <h2 class="text-center mb-4">About Us</h2>
+
+  <div class="row align-items-center">
+    <!-- Left side: Image -->
+    <div class="col-md-6 mb-4">
+      <img src="https://source.unsplash.com/600x400/?books,reading" alt="Book Store" class="img-fluid rounded shadow">
+    </div>
+
+    <!-- Right side: Content -->
+    <div class="col-md-6">
+      <h4>Welcome to Mohit's Book Store</h4>
+      <p class="lead">
+        We are passionate about making books accessible to everyone. Whether you’re a student, a professional, 
+        or just a book lover, we provide a wide range of books, stationery, and study materials at affordable prices.
+      </p>
+      <p>
+        Established with the mission of spreading knowledge, our store offers both physical and digital books, 
+        quick doorstep delivery, and great customer service. We believe that reading should be enjoyable, 
+        convenient, and within everyone’s reach.
+      </p>
+      <p>
+        With a growing collection and reliable delivery, <strong>Mohit's Book Store</strong> is your one-stop 
+        destination for all educational and reading needs.
+      </p>
+      <a href="/services" class="btn btn-primary mt-2">Explore Our Services</a>
+    </div>
+  </div>
+
+  <!-- Mission & Vision -->
+  <div class="row mt-5">
+    <div class="col-md-6 mb-4">
+      <div class="card shadow border-0 h-100">
+        <div class="card-body">
+          <h5 class="card-title">Our Mission</h5>
+          <p class="card-text">
+            To provide affordable, high-quality books and stationery to readers and learners worldwide, 
+            and to encourage the habit of reading among all age groups.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-4">
+      <div class="card shadow border-0 h-100">
+        <div class="card-body">
+          <h5 class="card-title">Our Vision</h5>
+          <p class="card-text">
+            To become the most trusted online bookstore by delivering knowledge, convenience, and 
+            excellent customer service at every step of the journey.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Team Section -->
+  <div class="mt-5 text-center">
+    <h4>Meet Our Team</h4>
+    <p class="text-muted">A group of passionate book lovers working to serve you better.</p>
+
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow border-0">
+          <img src="https://source.unsplash.com/200x200/?man,portrait" class="card-img-top rounded-circle p-3" alt="Founder">
+          <div class="card-body">
+            <h5 class="card-title">Mohit Jain</h5>
+            <p class="card-text">Founder & CEO</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow border-0">
+          <img src="https://source.unsplash.com/200x200/?woman,portrait" class="card-img-top rounded-circle p-3" alt="Manager">
+          <div class="card-body">
+            <h5 class="card-title">Drashti Munjyasara</h5>
+            <p class="card-text">Operations Manager</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow border-0">
+          <img src="https://source.unsplash.com/200x200/?man,smile" class="card-img-top rounded-circle p-3" alt="Support">
+          <div class="card-body">
+            <h5 class="card-title">Janvi Varandani</h5>
+            <p class="card-text">Customer Support Head</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock body %}
